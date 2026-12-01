@@ -31,11 +31,32 @@ const tareaEspecifica = tareas.find(tarea => tarea.id === 3)
 
 // -------------------- Ej 3.1 -------------------- //
 
-//    RESOLUCIÓN: ¿Corregir?
-/*
 const tareasActualizadas = tareas.map((tarea) =>
-  tarea.id === 4 ? {...tarea, completada: true} :tarea
+  tarea.id === 4 ? ({...tarea, completada: true}) :tarea
 );
 
-console.log(`tareas actualizadas: ${tareasActualizadas[4]}`)
-*/
+//console.log("Tareas actualizadas:", tareasActualizadas[3]);
+
+
+
+
+// -------------------- Ej 4.1 -------------------- //
+
+const tareasRestantes = tareas.filter(tarea => tarea.id!==2);
+
+//console.log(tareasRestantes);
+
+
+
+
+// -------------------- Ej 5.1 -------------------- //
+
+const pendientesUrgentes = tareas.map(tarea => 
+  tarea.completada===false? tarea=({...tarea, urgente:true}): tarea
+).filter(tarea=> tarea.completada === false)
+
+descripcionesUrgentes = pendientesUrgentes.map(tarea => String(tarea.descripcion))
+
+//console.log(pendientesUrgentes);  console.log(descripcionesUrgentes);
+
+

@@ -11,3 +11,9 @@ export const productos = [
   { id: 8, nombre: 'Alfombrilla XL', categoria: 'Accesorios', precio: 15, stock: 25, enOferta: false },
 ]
 
+
+
+
+
+
+

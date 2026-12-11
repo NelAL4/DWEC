@@ -1,0 +1,1 @@
+console.log(document.querySelector("#formulario-contacto").innerHTML);//devuelve String en vez del codigo fuente

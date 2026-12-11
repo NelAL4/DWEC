@@ -1,1 +1,0 @@
-document.querySelector("#titulo-principal").id="titulo-grande";

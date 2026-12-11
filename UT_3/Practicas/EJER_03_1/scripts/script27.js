@@ -2,6 +2,8 @@ const clasesNormales=[...document.querySelectorAll(".card")].filter(clase => !cl
 clasesNormales.forEach(clase => clase.style.border = "2px dotted black")
 
 console.log(clasesNormales);
+/**
+Ejercicio de un examen(?)
 
 const crearTarjeta = (pelicula) => {
   const tarjeta = document.createElement('article');
@@ -28,3 +30,4 @@ const crearTarjeta = (pelicula) => {
   boton.disabled = tarjeta.classList.contains('agotada')
   
 };
+*/

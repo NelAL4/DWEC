@@ -8,3 +8,13 @@ clases.forEach(clase => {
         clase.querySelector(".info").append(linea)
     }
 )
+
+/*
+ClassList methods:
+
+add("clase")    	            Añade una clase.
+remove("clase")	                Elimina una clase.
+toggle("clase")	                Añade la clase si no existe o la elimina si existe.
+contains("clase")	            Comprueba si tiene esa clase. Devuelve true o false.
+replace("antigua", "nueva")	    Sustituye una clase por otra.
+*/
